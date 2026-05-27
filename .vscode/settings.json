@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/9cea37d3-bddf-47b8-859b-6916c1e05fad/resourceGroups/SwetcheByClearer-test-rg/providers/Microsoft.Web/sites/swetchebyclearerapp-test",
+    "appService.deploySubpath": "bin/publish"
+}

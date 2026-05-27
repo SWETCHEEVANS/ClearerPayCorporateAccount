@@ -1,0 +1,22 @@
+namespace SwetcheCorporate.Application.DTOs;
+
+// 1. Bank List DTO
+public record KrediBankDto(int Id, string InstitutionCode, string NipCode, string InstitutionName, string Category);
+
+// 2. Account Enquiry DTOs
+public record AccountEnquiryRequest(string account_no, string bank_code);
+public record AccountEnquiryResponse(string accountNumber, string accountName, string kycLevel, string bvn, string responseCode);
+
+// 3. Transfer DTOs
+public class KrediTransferRequest
+{
+    public string transaction_reference { get; set; } = string.Empty;
+    public string transaction_amount { get; set; } = string.Empty;
+    public string beneficiary_account_no { get; set; } = string.Empty;
+    public string beneficiary_account_name { get; set; } = string.Empty;
+    public string beneficiary_entity_code { get; set; } = string.Empty; // NIP Code
+    public string beneficiary_kyc_level { get; set; } = string.Empty;
+    public string narration { get; set; } = string.Empty;
+}
+
+public record KrediTransferResponseData(string transactionId, string transactionRef, string sessionId, string yourReference, string responseStatus, string message);
